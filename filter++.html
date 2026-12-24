@@ -17,6 +17,7 @@
         const swords = ["shit", "Shit", "SHIT", "s-hit"];
         const dwords = ["dick", "Dick", "DICK", "dlck"];
         const racialwords = ["nigga", "Nigga", "NIGGA", "n!gga", "N!gga", "N!GGA", "nigger", "Nigger", "NIGGER", "n!gger", "N!gger", "N!GGER"];
+        const words = ["gay", "GAY", "gAy", "Gay", "gaY", "GaY", "GAy", "gAY"];
         const special = ["fucking cunt", "Fucking Cunt"];
         const special_2 = ["Yes", "No", "no", "yes"];
       const special_3 = ["Lucia"];
@@ -35,6 +36,7 @@
         for (const word of swords) { userinput = userinput.replaceAll(word, "bovine excreta"); }
         for (const word of dwords) { userinput = userinput.replaceAll(word, "Male Penis"); }
         for (const word of racialwords) { userinput = userinput.replaceAll(word, "Term for black people"); }
+      for (const word of words) { userinput = userinput.replaceAll(word, "homosexual"); }
       for (const word of special_3) {userinput = userinput.replaceAll(word, "Neil Druckmann")}
       for (const word of special_4) {userinput = userinput.replaceAll(word, "Electric Eel")}
       for (const word of special_5) {userinput = userinput.replaceAll(word, "ABCDEFGHIJKLMNOPQRSTUVWXYZ12345678910")}
